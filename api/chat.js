@@ -15,7 +15,7 @@ module.exports = async (req, res) => {
       "https://generativelanguage.googleapis.com/v1beta/models/" + model + ":generateContent",
       {
         method: "POST",
-        headers: { "content-type": "application/json", "x-goog-api-key": process.env.AQ.Ab8RN6I6JqCNAHEZawxAZO7xq5SkbN3PYGvQJMZqjsCgKFx-gQ },
+        headers: { "content-type": "application/json", "AQ.Ab8RN6I6JqCNAHEZawxAZO7xq5SkbN3PYGvQJMZqjsCgKFx-gQ": process.env.AQ.Ab8RN6I6JqCNAHEZawxAZO7xq5SkbN3PYGvQJMZqjsCgKFx-gQ },
         body: JSON.stringify({
           systemInstruction: { parts: [{ text: SYS }] },
           contents: msgs,
